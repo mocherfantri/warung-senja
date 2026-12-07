@@ -1,13 +1,11 @@
 # Warung Senja — Point & Click
 
-[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/test-entry-owner/warung-senja-test-entry/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/test-entry-owner/warung-senja-test-entry/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/mocherfantri/warung-senja/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/mocherfantri/warung-senja/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
-> Repo ini adalah **entri uji lokal** untuk bounty make.fun
-> "Make the best point and click game". Nama owner/repo di badge di atas
-> (`test-entry-owner` / `warung-senja-test-entry`) adalah placeholder dan
-> bukan akun nyata.
+> Repo ini adalah entri untuk bounty make.fun
+> "Make the best point and click game".
 
 Game point-and-click 2D berbahasa Indonesia, dibuat dari file statis
 (HTML/CSS/JS murni, tanpa library dan tanpa network). Dimainkan di browser
